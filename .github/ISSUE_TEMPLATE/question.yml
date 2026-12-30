@@ -1,0 +1,38 @@
+name: Poser une question
+description: Une question sur l'utilisation de Gecko. Elle sera publique.
+title: "Question : "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Cette question sera visible par tout le monde.** N'y mettez ni nom de client, ni montant, ni coordonnées.
+  - type: input
+    id: ecran
+    attributes:
+      label: Écran concerné
+      description: Par exemple Factures, Dépenses, Tableau de bord.
+    validations:
+      required: false
+  - type: textarea
+    id: question
+    attributes:
+      label: Votre question
+      description: Ce que vous vouliez faire, et ce qui s'est passé.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Gecko
+      description: Rempli automatiquement depuis Gecko (Aide → Poser une question).
+    validations:
+      required: false
+  - type: input
+    id: os
+    attributes:
+      label: Système
+      description: Rempli automatiquement depuis Gecko.
+    validations:
+      required: false
